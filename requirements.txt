@@ -1,0 +1,2 @@
+-r robot_core/requirements.txt
+opencv-python

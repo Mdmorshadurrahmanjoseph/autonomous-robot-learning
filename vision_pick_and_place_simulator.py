@@ -20,7 +20,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-import learned_pick_and_place_simulator as sim
+from robot_core import learned_pick_and_place_simulator as sim
 from object_perception import render_camera, detect_object, annotate_detection
 
 RESULTS_DIR = Path(__file__).resolve().parent / "results"
